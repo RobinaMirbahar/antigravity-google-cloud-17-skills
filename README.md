@@ -173,3 +173,7 @@ If you are designing your own internal developer platform or Antigravity plugin,
 ---
 
 **Official Documentation:** [Google Cloud Run](https://cloud.google.com/run/docs) | [Firebase Security Rules](https://firebase.google.com/docs/rules) | [gcloud CLI Reference](https://cloud.google.com/sdk/gcloud/reference) | [Google Maps Platform](https://developers.google.com/maps/documentation)
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/antigravity-google-cloud-17-skills/issues) · 🍌 Check out the new Nano Banana project: [embroidery-samurai-nano-banana-veo](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo)
